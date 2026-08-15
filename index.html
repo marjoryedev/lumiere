@@ -1,0 +1,1132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="Lumière — moda feminina contemporânea."
+  >
+
+  <title>Lumière | Moda Feminina</title>
+
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+}
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f7f5f2;
+      color: #1f1f1f;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    .container {
+      width: min(1180px, 92%);
+      margin: 0 auto;
+    }
+
+    /* =========================
+       HEADER
+    ========================= */
+
+    header {
+      background: #f7f5f2;
+      border-bottom: 1px solid #ddd9d3;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .navbar {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
+    }
+
+    .logo {
+      font-family: Georgia, serif;
+      font-size: 1.8rem;
+      letter-spacing: 3px;
+      font-weight: normal;
+    }
+
+    .logo span {
+      font-size: 0.65rem;
+      display: block;
+      text-align: center;
+      letter-spacing: 5px;
+      margin-top: -4px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .nav-links a {
+      transition: opacity 0.2s;
+    }
+
+    .nav-links a:hover {
+      opacity: 0.55;
+    }
+
+    .header-actions {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+    }
+
+    .header-actions a {
+      font-size: 1.1rem;
+    }
+
+    /* =========================
+       HERO
+    ========================= */
+
+    .hero {
+      min-height: 650px;
+      background:
+        linear-gradient(
+          90deg,
+          rgba(20, 20, 20, 0.55),
+          rgba(20, 20, 20, 0.05)
+        ),
+        linear-gradient(135deg, #c9c0b7, #8c8178);
+
+      display: flex;
+      align-items: center;
+      color: white;
+    }
+
+    .hero-content {
+      max-width: 600px;
+      padding: 90px 0;
+    }
+
+    .hero-label {
+      text-transform: uppercase;
+      letter-spacing: 4px;
+      font-size: 0.75rem;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-family: Georgia, serif;
+      font-weight: normal;
+      font-size: clamp(3rem, 7vw, 6rem);
+      line-height: 0.98;
+      margin-bottom: 25px;
+    }
+
+    .hero p {
+      max-width: 470px;
+      font-size: 1.05rem;
+      margin-bottom: 32px;
+      color: #f5f3f0;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 26px;
+      background: white;
+      color: #202020;
+      text-transform: uppercase;
+      font-size: 0.78rem;
+      letter-spacing: 1.5px;
+      font-weight: bold;
+      transition: 0.25s;
+    }
+
+    .btn:hover {
+      background: #202020;
+      color: white;
+    }
+
+    .btn-dark {
+      background: #202020;
+      color: white;
+    }
+
+    .btn-dark:hover {
+      background: #444;
+    }
+
+    /* =========================
+       CATEGORIAS
+    ========================= */
+
+    section {
+      padding: 90px 0;
+    }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 45px;
+    }
+
+    .section-heading span {
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 0.7rem;
+      color: #777;
+    }
+
+    .section-heading h2 {
+      font-family: Georgia, serif;
+      font-weight: normal;
+      font-size: 2.7rem;
+      margin-top: 8px;
+    }
+
+    .categories {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .category {
+      min-height: 390px;
+      display: flex;
+      align-items: flex-end;
+      padding: 28px;
+      position: relative;
+      overflow: hidden;
+      color: white;
+    }
+
+    .category::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        transparent 35%,
+        rgba(0, 0, 0, 0.65)
+      );
+    }
+
+    .category:nth-child(1) {
+      background: linear-gradient(145deg, #bca99b, #6f6259);
+    }
+
+    .category:nth-child(2) {
+      background: linear-gradient(145deg, #d6c8bc, #8b7668);
+    }
+
+    .category:nth-child(3) {
+      background: linear-gradient(145deg, #a7a39c, #55524d);
+    }
+
+    .category-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .category h3 {
+      font-family: Georgia, serif;
+      font-size: 2rem;
+      font-weight: normal;
+      margin-bottom: 5px;
+    }
+
+    .category p {
+      font-size: 0.85rem;
+      opacity: 0.9;
+    }
+
+    /* =========================
+       PRODUTOS
+    ========================= */
+
+    .products-section {
+      background: white;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+
+    .product {
+      position: relative;
+    }
+
+    .product-image {
+      height: 360px;
+      display: flex;
+      align-items: flex-end;
+      padding: 20px;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+
+    .product:hover .product-image {
+      transform: translateY(-4px);
+    }
+
+    .product:nth-child(1) .product-image {
+      background: linear-gradient(145deg, #d7ccc2, #9b8979);
+    }
+
+    .product:nth-child(2) .product-image {
+      background: linear-gradient(145deg, #c8c8c4, #777770);
+    }
+
+    .product:nth-child(3) .product-image {
+      background: linear-gradient(145deg, #ddd0c6, #a17e6d);
+    }
+
+    .product:nth-child(4) .product-image {
+      background: linear-gradient(145deg, #bdbab4, #77746d);
+    }
+
+    .product-placeholder {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(255,255,255,0.8);
+      font-family: Georgia, serif;
+      font-size: 1.1rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .product-tag {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      background: white;
+      padding: 6px 10px;
+      font-size: 0.65rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .product-info {
+      padding: 17px 0;
+    }
+
+    .product-info h3 {
+      font-family: Georgia, serif;
+      font-size: 1.15rem;
+      font-weight: normal;
+      margin-bottom: 4px;
+    }
+
+    .product-info p {
+      color: #777;
+      font-size: 0.85rem;
+      margin-bottom: 8px;
+    }
+
+    .price {
+      font-weight: bold;
+      font-size: 0.95rem;
+    }
+
+    /* =========================
+       SOBRE
+    ========================= */
+
+    .about {
+      background: #e9e4de;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 70px;
+      align-items: center;
+    }
+
+    .about-visual {
+      min-height: 470px;
+      background: linear-gradient(145deg, #c5b7aa, #817368);
+      display: grid;
+      place-items: center;
+      color: white;
+      font-family: Georgia, serif;
+      font-size: 2rem;
+      letter-spacing: 4px;
+    }
+
+    .about-text span {
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      color: #777;
+      font-size: 0.7rem;
+    }
+
+    .about-text h2 {
+      font-family: Georgia, serif;
+      font-weight: normal;
+      font-size: 3rem;
+      line-height: 1.1;
+      margin: 12px 0 22px;
+    }
+
+    .about-text p {
+      color: #5f5b57;
+      max-width: 500px;
+      margin-bottom: 18px;
+    }
+
+    /* =========================
+       NEWSLETTER
+    ========================= */
+
+    .newsletter {
+      text-align: center;
+      background: #202020;
+      color: white;
+    }
+
+    .newsletter h2 {
+      font-family: Georgia, serif;
+      font-size: 2.5rem;
+      font-weight: normal;
+      margin-bottom: 12px;
+    }
+
+    .newsletter p {
+      color: #c8c8c8;
+      margin-bottom: 25px;
+    }
+
+    .newsletter-form {
+      display: flex;
+      max-width: 500px;
+      margin: auto;
+    }
+
+    .newsletter-form input {
+      flex: 1;
+      border: none;
+      padding: 15px;
+      outline: none;
+    }
+
+    .newsletter-form button {
+      border: none;
+      padding: 15px 22px;
+      background: white;
+      color: #202020;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    /* =========================
+       FOOTER
+    ========================= */
+
+    footer {
+      background: #171717;
+      color: #bbb;
+      padding: 45px 0 25px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 50px;
+      padding-bottom: 35px;
+    }
+
+    .footer-logo {
+      color: white;
+      font-family: Georgia, serif;
+      font-size: 1.6rem;
+      letter-spacing: 3px;
+      margin-bottom: 12px;
+    }
+
+    .footer-description {
+      max-width: 350px;
+      font-size: 0.9rem;
+      line-height: 1.7;
+    }
+
+    .footer-column h3 {
+      color: white;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin-bottom: 15px;
+    }
+
+    .footer-column ul {
+      list-style: none;
+    }
+
+    .footer-column li {
+      margin-bottom: 8px;
+      font-size: 0.85rem;
+    }
+
+    .footer-column a:hover {
+      color: white;
+    }
+
+    .copyright {
+      border-top: 1px solid #333;
+      padding-top: 20px;
+      font-size: 0.78rem;
+      text-align: center;
+    }
+
+    /* =========================
+       RESPONSIVIDADE
+    ========================= */
+
+    @media (max-width: 950px) {
+
+      .products {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .categories {
+        grid-template-columns: 1fr;
+      }
+
+      .category {
+        min-height: 300px;
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .about-visual {
+        min-height: 350px;
+      }
+    }
+
+    @media (max-width: 700px) {
+
+      .navbar {
+        flex-direction: column;
+        padding: 18px 0;
+      }
+
+      .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+      }
+
+      .header-actions {
+        display: none;
+      }
+
+      .hero {
+        min-height: 580px;
+      }
+
+      section {
+        padding: 65px 0;
+      }
+
+      .products {
+        grid-template-columns: 1fr;
+      }
+
+      .product-image {
+        height: 420px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+
+      .newsletter-form {
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .newsletter-form input,
+      .newsletter-form button {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- =========================
+       HEADER
+  ========================= -->
+
+  <header>
+
+    <nav class="container navbar">
+
+      <a href="#inicio" class="logo">
+        LUMIÈRE
+        <span>MODA FEMININA</span>
+      </a>
+
+      <ul class="nav-links">
+        <li>
+          <a href="#inicio">Início</a>
+        </li>
+
+        <li>
+          <a href="#colecao">Coleção</a>
+        </li>
+
+        <li>
+          <a href="#novidades">Novidades</a>
+        </li>
+
+        <li>
+          <a href="#sobre">Sobre</a>
+        </li>
+      </ul>
+
+      <div class="header-actions">
+        <a href="#novidades" title="Produtos">
+          ♡
+        </a>
+
+        <a href="#contato" title="Contato">
+          ♧
+        </a>
+      </div>
+
+    </nav>
+
+  </header>
+
+
+  <main>
+
+    <!-- =========================
+         HERO
+    ========================= -->
+
+    <section class="hero" id="inicio">
+
+      <div class="container">
+
+        <div class="hero-content">
+
+          <div class="hero-label">
+            Nova coleção • 2026
+          </div>
+
+          <h1>
+            Vista aquilo que representa você.
+          </h1>
+
+          <p>
+            Peças contemporâneas, essenciais e atemporais
+            para criar combinações que acompanham o seu estilo.
+          </p>
+
+          <a href="#novidades" class="btn">
+            Explorar coleção
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =========================
+         CATEGORIAS
+    ========================= -->
+
+    <section id="colecao">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <span>
+            Explore
+          </span>
+
+          <h2>
+            Encontre seu estilo
+          </h2>
+
+        </div>
+
+
+        <div class="categories">
+
+          <a href="#novidades" class="category">
+
+            <div class="category-content">
+
+              <h3>
+                Essentials
+              </h3>
+
+              <p>
+                Peças básicas para todos os dias.
+              </p>
+
+            </div>
+
+          </a>
+
+
+          <a href="#novidades" class="category">
+
+            <div class="category-content">
+
+              <h3>
+                Elegance
+              </h3>
+
+              <p>
+                Para momentos que pedem algo especial.
+              </p>
+
+            </div>
+
+          </a>
+
+
+          <a href="#novidades" class="category">
+
+            <div class="category-content">
+
+              <h3>
+                Casual
+              </h3>
+
+              <p>
+                Conforto sem abrir mão do estilo.
+              </p>
+
+            </div>
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =========================
+         PRODUTOS
+    ========================= -->
+
+    <section class="products-section" id="novidades">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <span>
+            Destaques
+          </span>
+
+          <h2>
+            Peças selecionadas
+          </h2>
+
+        </div>
+
+
+        <div class="products">
+
+          <!-- PRODUTO 1 -->
+
+          <article class="product">
+
+            <div class="product-image">
+
+              <span class="product-tag">
+                Novo
+              </span>
+
+              <div class="product-placeholder">
+                Blazer
+              </div>
+
+            </div>
+
+            <div class="product-info">
+
+              <h3>
+                Blazer Estruturado
+              </h3>
+
+              <p>
+                Alfaiataria contemporânea
+              </p>
+
+              <div class="price">
+                R$ 289,90
+              </div>
+
+            </div>
+
+          </article>
+
+
+          <!-- PRODUTO 2 -->
+
+          <article class="product">
+
+            <div class="product-image">
+
+              <span class="product-tag">
+                Bestseller
+              </span>
+
+              <div class="product-placeholder">
+                Vestido
+              </div>
+
+            </div>
+
+            <div class="product-info">
+
+              <h3>
+                Vestido Midi
+              </h3>
+
+              <p>
+                Silhueta fluida
+              </p>
+
+              <div class="price">
+                R$ 219,90
+              </div>
+
+            </div>
+
+          </article>
+
+
+          <!-- PRODUTO 3 -->
+
+          <article class="product">
+
+            <div class="product-image">
+
+              <div class="product-placeholder">
+                Camisa
+              </div>
+
+            </div>
+
+            <div class="product-info">
+
+              <h3>
+                Camisa Essential
+              </h3>
+
+              <p>
+                Algodão premium
+              </p>
+
+              <div class="price">
+                R$ 159,90
+              </div>
+
+            </div>
+
+          </article>
+
+
+          <!-- PRODUTO 4 -->
+
+          <article class="product">
+
+            <div class="product-image">
+
+              <span class="product-tag">
+                Destaque
+              </span>
+
+              <div class="product-placeholder">
+                Calça
+              </div>
+
+            </div>
+
+            <div class="product-info">
+
+              <h3>
+                Calça Wide Leg
+              </h3>
+
+              <p>
+                Modelagem confortável
+              </p>
+
+              <div class="price">
+                R$ 199,90
+              </div>
+
+            </div>
+
+          </article>
+
+        </div>
+
+
+        <div style="text-align: center; margin-top: 45px;">
+
+          <a href="#contato" class="btn btn-dark">
+            Ver coleção completa
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =========================
+         SOBRE A MARCA
+    ========================= -->
+
+    <section class="about" id="sobre">
+
+      <div class="container about-grid">
+
+        <div class="about-visual">
+          LUMIÈRE
+        </div>
+
+
+        <div class="about-text">
+
+          <span>
+            Nossa essência
+          </span>
+
+          <h2>
+            Menos excesso.
+            Mais identidade.
+          </h2>
+
+          <p>
+            A Lumière acredita em uma moda que não precisa
+            seguir todas as tendências para ser atual.
+          </p>
+
+          <p>
+            Criamos peças versáteis, com design atemporal
+            e atenção aos detalhes, para que cada mulher
+            possa construir seu próprio estilo.
+          </p>
+
+          <a href="#contato" class="btn btn-dark">
+            Conheça a Lumière
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =========================
+         NEWSLETTER
+    ========================= -->
+
+    <section class="newsletter" id="contato">
+
+      <div class="container">
+
+        <h2>
+          Faça parte da Lumière.
+        </h2>
+
+        <p>
+          Receba novidades, lançamentos e conteúdos
+          diretamente no seu e-mail.
+        </p>
+
+        <form
+          class="newsletter-form"
+          onsubmit="return false;"
+        >
+
+          <input
+            type="email"
+            placeholder="Seu melhor e-mail"
+            aria-label="Seu melhor e-mail"
+          >
+
+          <button type="submit">
+            Cadastrar
+          </button>
+
+        </form>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- =========================
+       FOOTER
+  ========================= -->
+
+  <footer>
+
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <div>
+
+          <div class="footer-logo">
+            LUMIÈRE
+          </div>
+
+          <p class="footer-description">
+            Moda feminina contemporânea para quem
+            transforma estilo em identidade.
+          </p>
+
+        </div>
+
+
+        <div class="footer-column">
+
+          <h3>
+            Navegação
+          </h3>
+
+          <ul>
+
+            <li>
+              <a href="#inicio">
+                Início
+              </a>
+            </li>
+
+            <li>
+              <a href="#colecao">
+                Coleção
+              </a>
+            </li>
+
+            <li>
+              <a href="#novidades">
+                Novidades
+              </a>
+            </li>
+
+            <li>
+              <a href="#sobre">
+                Sobre
+              </a>
+            </li>
+
+          </ul>
+
+        </div>
+
+
+        <div class="footer-column">
+
+          <h3>
+            Atendimento
+          </h3>
+
+          <ul>
+
+            <li>
+              <a href="mailto:contato@lumiere.com">
+                contato@lumiere.com
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://instagram.com/"
+                target="_blank"
+                rel="noopener"
+              >
+                Instagram
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://wa.me/5513999999999"
+                target="_blank"
+                rel="noopener"
+              >
+                WhatsApp
+              </a>
+            </li>
+
+          </ul>
+
+        </div>
+
+      </div>
+
+
+      <div class="copyright">
+
+        © 2026 Lumière • Projeto demonstrativo desenvolvido por Marjorye.
+
+      </div>
+
+    </div>
+
+  </footer>
+
+</body>
+</html>
